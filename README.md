@@ -4,6 +4,8 @@
 
 Code, split manifests and per-slice results for the paper *"Towards Trustworthy Brain Tumor MRI Benchmarks: Mirrored Near-Duplicate Leakage and a Leakage-Audited Lightweight Multi-Task Network for Segmentation and Classification"* (manuscript under review).
 
+📄 **Paper:** [manuscript (PDF)](paper/manuscript.pdf) · [supplementary material (PDF)](paper/supplementary_material.pdf)
+
 ![Study overview](figures/fig1_overview.png)
 
 ## In one paragraph
@@ -70,6 +72,7 @@ notebooks/   Google Colab pipeline (run in the order below)
 results/     every result table behind the paper (per-seed, per-slice, gate contrasts, leakage, robustness, XAI)
 manifests/   split_manifest.csv (controlled BRISC split with near-duplicate clusters), xcls_manifest.csv (BDNeuro-MRI audit)
 figures/     paper figures
+paper/       manuscript and supplementary material (PDF, under review)
 docs/        how to run the notebooks
 ```
 

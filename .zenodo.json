@@ -1,0 +1,15 @@
+{
+  "title": "Towards Trustworthy Brain Tumor MRI Benchmarks: Mirrored Near-Duplicate Leakage and a Leakage-Audited Lightweight Multi-Task Network for Segmentation and Classification (code, split manifests and results)",
+  "upload_type": "software",
+  "description": "Google Colab pipeline, near-duplicate-controlled BRISC 2025 split manifests, BDNeuro-MRI duplicate audit, per-seed and per-slice result tables and figures accompanying the manuscript 'Towards Trustworthy Brain Tumor MRI Benchmarks: Mirrored Near-Duplicate Leakage and a Leakage-Audited Lightweight Multi-Task Network for Segmentation and Classification'.",
+  "creators": [
+    {"name": "Maruf, Md Mahmudul Islam", "affiliation": "University of Global Village, Barishal, Bangladesh"},
+    {"name": "Junaid, Md", "affiliation": "University of Global Village, Barishal, Bangladesh"},
+    {"name": "Sultana, Hajera", "affiliation": "University of Global Village, Barishal, Bangladesh"},
+    {"name": "Rafi, Md Naimul Islam", "affiliation": "East West University, Dhaka, Bangladesh"},
+    {"name": "Hasnat, Akash", "affiliation": "Comilla University, Cumilla, Bangladesh"}
+  ],
+  "keywords": ["brain tumor", "MRI", "data leakage", "near-duplicate", "segmentation", "classification", "benchmark audit", "lightweight network", "BRISC"],
+  "license": "MIT",
+  "access_right": "open"
+}
