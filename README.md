@@ -60,29 +60,44 @@ figures/     paper figures
 docs/        how to run the notebooks
 ```
 
-## Data
+Quick links: [Datasets](#datasets) · [Notebooks](#notebooks) · [Results](results/) · [Figures](figures/)
 
-Images are not redistributed; download them from the original sources:
+## Datasets
 
-- **BRISC 2025** — Fateh et al., *Scientific Data* 13, 361 (2026), [doi:10.1038/s41597-026-06753-y](https://doi.org/10.1038/s41597-026-06753-y)
-- **BDNeuro-MRI** — Hira et al., Mendeley Data v9 (2026), [doi:10.17632/zwr4ntf94j.9](https://doi.org/10.17632/zwr4ntf94j.9) (file `Brain_Tumor_MRI_Dataset_Final.zip`)
+The images are not redistributed here. Download them from the original sources and place the ZIP files in
+`MyDrive/BrainTumor_Research_mirrorfree/datasets/` (see [docs/RUN_ORDER.md](docs/RUN_ORDER.md)).
 
-`manifests/split_manifest.csv` reproduces the exact near-duplicate-controlled split (train / validation / test = 2,811 / 496 / 1,000) without rerunning the audit.
+| Dataset | Role in this study | Download | Reference |
+|---|---|---|---|
+| **BRISC 2025** (6,000 T1-CE slices, masks + 4 classes) | training, validation and test (controlled split) | [Kaggle](https://www.kaggle.com/datasets/briscdataset/brisc2025/) · [Zenodo](https://zenodo.org/records/17524350) · [Mendeley Data](https://data.mendeley.com/datasets/c7dj4pwhcv) | Fateh et al., *Scientific Data* 13, 361 (2026), [doi:10.1038/s41597-026-06753-y](https://doi.org/10.1038/s41597-026-06753-y) |
+| **BDNeuro-MRI** (5,941 images, 4 classes) | duplicate-audited zero-shot test and transfer | [Mendeley Data v9](https://data.mendeley.com/datasets/zwr4ntf94j/9) (file `Brain_Tumor_MRI_Dataset_Final.zip`) | Hira et al. (2026), [doi:10.17632/zwr4ntf94j.9](https://doi.org/10.17632/zwr4ntf94j.9) |
 
-## Reproducing the results
+[`manifests/split_manifest.csv`](manifests/split_manifest.csv) reproduces the exact near-duplicate-controlled split
+(train / validation / test = 2,811 / 496 / 1,000, with cluster ids) and
+[`manifests/xcls_manifest.csv`](manifests/xcls_manifest.csv) the BDNeuro-MRI duplicate audit.
 
-The pipeline runs on a free Google Colab T4 GPU in parts of under three hours each; every part resumes after a disconnect. See [docs/RUN_ORDER.md](docs/RUN_ORDER.md).
+## Notebooks
 
-| Order | Notebook | What it does |
-|---|---|---|
-| 1 | `Part1` | data loading, near-duplicate audit (direct + mirrored/rotated), controlled split, model definitions |
-| 2 | `Part2a`, `Part2b` | training: LBN-F, ablations, baselines (five seeds) |
-| 3 | `Part3` | test evaluation, classification, statistics and claim gate |
-| 4 | `Part4` | robustness, uncertainty, calibration, explainability |
-| 5–6 | `Part5`, `Part6` | YOLO11 segmentation and classification baselines |
-| 7–8 | `Part7`, `Part8` | BDNeuro-MRI duplicate audit, zero-shot test and transfer |
-| 9 | `Part9a`–`Part9d` | stress tests: twice the budget, leak experiment, null gate, permutation tests, 256 px |
-| 10 | `Part10a`, `Part10b` | nnU-Net 2D baseline (resumable across sessions); U-Net at 256 px |
+The pipeline runs on a free Google Colab T4 GPU in parts of under three hours each; every part resumes after a
+disconnect. Run them in this order (details: [docs/RUN_ORDER.md](docs/RUN_ORDER.md)).
+
+| Part | Notebook | What it does | Colab |
+|---|---|---|---|
+| 1 | [Part1_of_8_colab_Setup_data_audit_split_models.ipynb](notebooks/Part1_of_8_colab_Setup_data_audit_split_models.ipynb) | Data loading, near-duplicate audit (direct + mirrored/rotated), controlled split, model definitions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part1_of_8_colab_Setup_data_audit_split_models.ipynb) |
+| 2a | [Part2a_of_10_colab_Proposed_and_ablations.ipynb](notebooks/Part2a_of_10_colab_Proposed_and_ablations.ipynb) | Training: LBN-F, LBN-F-R and ablations (five seeds) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part2a_of_10_colab_Proposed_and_ablations.ipynb) |
+| 2b | [Part2b_of_10_colab_Baselines_and_finish.ipynb](notebooks/Part2b_of_10_colab_Baselines_and_finish.ipynb) | Training: five baselines (five seeds) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part2b_of_10_colab_Baselines_and_finish.ipynb) |
+| 3 | [Part3_of_8_colab_Test_evaluation_classification_statistic.ipynb](notebooks/Part3_of_8_colab_Test_evaluation_classification_statistic.ipynb) | Test evaluation, classification metrics, statistics and claim gate | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part3_of_8_colab_Test_evaluation_classification_statistic.ipynb) |
+| 4 | [Part4_of_8_colab_Robustness_uncertainty_calibration_XAI_e.ipynb](notebooks/Part4_of_8_colab_Robustness_uncertainty_calibration_XAI_e.ipynb) | Robustness, uncertainty, calibration, explainability | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part4_of_8_colab_Robustness_uncertainty_calibration_XAI_e.ipynb) |
+| 5 | [Part5_of_8_colab_YOLO_segmentation_baselines_and_comparis.ipynb](notebooks/Part5_of_8_colab_YOLO_segmentation_baselines_and_comparis.ipynb) | YOLO11 segmentation baselines | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part5_of_8_colab_YOLO_segmentation_baselines_and_comparis.ipynb) |
+| 6 | [Part6_of_8_colab_Tumor_type_YOLO_baselines_and_optional_e.ipynb](notebooks/Part6_of_8_colab_Tumor_type_YOLO_baselines_and_optional_e.ipynb) | YOLO11 tumor-type baselines | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part6_of_8_colab_Tumor_type_YOLO_baselines_and_optional_e.ipynb) |
+| 7 | [Part7_of_8_colab_External_validation_on_BDNeuro_MRI_remed_FIXED3.ipynb](notebooks/Part7_of_8_colab_External_validation_on_BDNeuro_MRI_remed_FIXED3.ipynb) | BDNeuro-MRI duplicate audit and zero-shot test | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part7_of_8_colab_External_validation_on_BDNeuro_MRI_remed_FIXED3.ipynb) |
+| 8 | [Part8_of_8_colab_Transfer_YOLO_on_the_external_set_export_FIXED3.ipynb](notebooks/Part8_of_8_colab_Transfer_YOLO_on_the_external_set_export_FIXED3.ipynb) | Transfer on BDNeuro-MRI and export | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part8_of_8_colab_Transfer_YOLO_on_the_external_set_export_FIXED3.ipynb) |
+| 9a | [Part9a_of_10_colab_fair_budget.ipynb](notebooks/Part9a_of_10_colab_fair_budget.ipynb) | Twice the training budget | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part9a_of_10_colab_fair_budget.ipynb) |
+| 9b | [Part9b_of_10_colab_nnunet.ipynb](notebooks/Part9b_of_10_colab_nnunet.ipynb) | nnU-Net 2D baseline (first session) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part9b_of_10_colab_nnunet.ipynb) |
+| 9c | [Part9c_of_10_colab_nnunet_continue.ipynb](notebooks/Part9c_of_10_colab_nnunet_continue.ipynb) | nnU-Net (continued) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part9c_of_10_colab_nnunet_continue.ipynb) |
+| 9d | [Part9d_of_10_colab_resolution_256_and_finish.ipynb](notebooks/Part9d_of_10_colab_resolution_256_and_finish.ipynb) | 256 x 256 px check and completeness check | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part9d_of_10_colab_resolution_256_and_finish.ipynb) |
+| 10a | [Part10a_of_10_colab_nnunet_finish.ipynb](notebooks/Part10a_of_10_colab_nnunet_finish.ipynb) | nnU-Net 2D, resumable until finished | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part10a_of_10_colab_nnunet_finish.ipynb) |
+| 10b | [Part10b_of_10_colab_unet_256.ipynb](notebooks/Part10b_of_10_colab_unet_256.ipynb) | U-Net at 256 x 256 px (three seeds) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor/blob/main/notebooks/Part10b_of_10_colab_unet_256.ipynb) |
 
 ## Citation
 
