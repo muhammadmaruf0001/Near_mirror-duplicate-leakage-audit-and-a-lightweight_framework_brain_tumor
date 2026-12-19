@@ -1,0 +1,103 @@
+model,kind,dataset,method,layer,n,pipeline_agreement,subset,enrichment_gt
+B_fixed (ours),ours,BRISC test,gradcampp,csff.fuse.2,65,1.0,correct,0.8324705523402742
+B_fixed (ours),ours,BRISC test,gradcampp,csff.fuse.2,38,1.0,misclassified,0.8998356664619805
+B_fixed (ours),ours,BRISC test,hirescam,csff.fuse.2,65,1.0,correct,1.614232929417657
+B_fixed (ours),ours,BRISC test,hirescam,csff.fuse.2,38,1.0,misclassified,1.5518542763472412
+B_fixed (ours),ours,BRISC test,layercam,csff.fuse.2,65,1.0,correct,1.1119051743449193
+B_fixed (ours),ours,BRISC test,layercam,csff.fuse.2,38,1.0,misclassified,1.022070455680272
+B_fixed (ours),ours,BRISC test,scorecam,csff.fuse.2,65,1.0,correct,2.094651879383019
+B_fixed (ours),ours,BRISC test,scorecam,csff.fuse.2,38,1.0,misclassified,1.993643346359022
+B_fixed (ours),ours,BRISC test,intgrad,csff.fuse.2,65,1.0,correct,14.511361574326049
+B_fixed (ours),ours,BRISC test,intgrad,csff.fuse.2,38,1.0,misclassified,16.652489008776197
+B_fixed (ours),ours,BRISC test,occlusion,csff.fuse.2,65,1.0,correct,16.269440153019794
+B_fixed (ours),ours,BRISC test,occlusion,csff.fuse.2,38,1.0,misclassified,3.849792162415085
+B_fixed (ours),ours,BRISC test,gradcampp (decoder L0),dec[0],65,1.0,correct,8.188048004291034
+B_fixed (ours),ours,BRISC test,gradcampp (decoder L0),dec[0],38,1.0,misclassified,3.9438695943719195
+B_fixed (ours),ours,BRISC test,hirescam (decoder L0),dec[0],65,1.0,correct,91.48165335221096
+B_fixed (ours),ours,BRISC test,hirescam (decoder L0),dec[0],38,1.0,misclassified,65.04244931704713
+B_fixed (ours),ours,BRISC test,layercam (decoder L0),dec[0],65,1.0,correct,93.03331336865404
+B_fixed (ours),ours,BRISC test,layercam (decoder L0),dec[0],38,1.0,misclassified,77.651811169099
+U_unet_std,baseline,BRISC test,gradcampp,enc.4,70,1.0,correct,1.8408359696942682
+U_unet_std,baseline,BRISC test,gradcampp,enc.4,33,1.0,misclassified,1.7550336465202785
+U_unet_std,baseline,BRISC test,hirescam,enc.4,70,1.0,correct,1.3406409928527232
+U_unet_std,baseline,BRISC test,hirescam,enc.4,33,1.0,misclassified,1.5744840588619773
+U_unet_std,baseline,BRISC test,layercam,enc.4,70,1.0,correct,1.8406616784724787
+U_unet_std,baseline,BRISC test,layercam,enc.4,33,1.0,misclassified,1.7550262643198213
+U_unet_std,baseline,BRISC test,scorecam,enc.4,70,1.0,correct,1.5472456860228467
+U_unet_std,baseline,BRISC test,scorecam,enc.4,33,1.0,misclassified,1.303741882577881
+U_unet_std,baseline,BRISC test,intgrad,enc.4,70,1.0,correct,7.6524489669086915
+U_unet_std,baseline,BRISC test,intgrad,enc.4,33,1.0,misclassified,6.455102518214614
+U_unet_std,baseline,BRISC test,occlusion,enc.4,70,1.0,correct,8.412893807918907
+U_unet_std,baseline,BRISC test,occlusion,enc.4,33,1.0,misclassified,4.357670107464544
+U_unet_pm,baseline,BRISC test,gradcampp,enc.4,65,1.0,correct,1.1352022877643444
+U_unet_pm,baseline,BRISC test,gradcampp,enc.4,38,1.0,misclassified,0.512023991859586
+U_unet_pm,baseline,BRISC test,hirescam,enc.4,65,1.0,correct,1.3126885233939785
+U_unet_pm,baseline,BRISC test,hirescam,enc.4,38,1.0,misclassified,0.5554294616896174
+U_unet_pm,baseline,BRISC test,layercam,enc.4,65,1.0,correct,1.1462446994440232
+U_unet_pm,baseline,BRISC test,layercam,enc.4,38,1.0,misclassified,0.5139647222218173
+U_unet_pm,baseline,BRISC test,scorecam,enc.4,65,1.0,correct,1.7464824239771637
+U_unet_pm,baseline,BRISC test,scorecam,enc.4,38,1.0,misclassified,1.3681155980509636
+U_unet_pm,baseline,BRISC test,intgrad,enc.4,65,1.0,correct,4.722471871161815
+U_unet_pm,baseline,BRISC test,intgrad,enc.4,38,1.0,misclassified,7.615106653029554
+U_unet_pm,baseline,BRISC test,occlusion,enc.4,65,1.0,correct,1.978010039868059
+U_unet_pm,baseline,BRISC test,occlusion,enc.4,38,1.0,misclassified,1.8996997555534214
+AttnUNet,baseline,BRISC test,gradcampp,enc.4,65,1.0,correct,1.1543242177239639
+AttnUNet,baseline,BRISC test,gradcampp,enc.4,38,1.0,misclassified,0.676304793956336
+AttnUNet,baseline,BRISC test,hirescam,enc.4,65,1.0,correct,1.2061461699720908
+AttnUNet,baseline,BRISC test,hirescam,enc.4,38,1.0,misclassified,0.7324464669388161
+AttnUNet,baseline,BRISC test,layercam,enc.4,65,1.0,correct,1.157562137162725
+AttnUNet,baseline,BRISC test,layercam,enc.4,38,1.0,misclassified,0.6781864115397248
+AttnUNet,baseline,BRISC test,scorecam,enc.4,65,1.0,correct,2.0039763104386465
+AttnUNet,baseline,BRISC test,scorecam,enc.4,38,1.0,misclassified,1.7224810652097406
+AttnUNet,baseline,BRISC test,intgrad,enc.4,65,1.0,correct,3.5860247610324456
+AttnUNet,baseline,BRISC test,intgrad,enc.4,38,1.0,misclassified,4.858575529779959
+AttnUNet,baseline,BRISC test,occlusion,enc.4,65,1.0,correct,1.9002163429835417
+AttnUNet,baseline,BRISC test,occlusion,enc.4,38,1.0,misclassified,2.1970397813142397
+TransUNet_lite,baseline,BRISC test,gradcampp,enc.3,71,1.0,correct,2.2139171718867865
+TransUNet_lite,baseline,BRISC test,gradcampp,enc.3,32,1.0,misclassified,2.6883432216396987
+TransUNet_lite,baseline,BRISC test,hirescam,enc.3,71,1.0,correct,21.149803856090642
+TransUNet_lite,baseline,BRISC test,hirescam,enc.3,32,1.0,misclassified,12.191269593233935
+TransUNet_lite,baseline,BRISC test,layercam,enc.3,71,1.0,correct,13.914232053008599
+TransUNet_lite,baseline,BRISC test,layercam,enc.3,32,1.0,misclassified,10.011962044141995
+TransUNet_lite,baseline,BRISC test,scorecam,enc.3,71,1.0,correct,2.195833294234447
+TransUNet_lite,baseline,BRISC test,scorecam,enc.3,32,1.0,misclassified,1.860600239130727
+TransUNet_lite,baseline,BRISC test,intgrad,enc.3,71,1.0,correct,13.36126046979979
+TransUNet_lite,baseline,BRISC test,intgrad,enc.3,32,1.0,misclassified,19.343946353552038
+TransUNet_lite,baseline,BRISC test,occlusion,enc.3,71,1.0,correct,8.355594089511975
+TransUNet_lite,baseline,BRISC test,occlusion,enc.3,32,1.0,misclassified,4.560644795745443
+MobileUNet,baseline,BRISC test,gradcampp,enc.4,75,1.0,correct,2.6774634284617616
+MobileUNet,baseline,BRISC test,gradcampp,enc.4,28,1.0,misclassified,1.4864370860167238
+MobileUNet,baseline,BRISC test,hirescam,enc.4,75,1.0,correct,2.691591908192099
+MobileUNet,baseline,BRISC test,hirescam,enc.4,28,1.0,misclassified,1.5169395129742254
+MobileUNet,baseline,BRISC test,layercam,enc.4,75,1.0,correct,2.677269003441766
+MobileUNet,baseline,BRISC test,layercam,enc.4,28,1.0,misclassified,1.4868270122602147
+MobileUNet,baseline,BRISC test,scorecam,enc.4,75,1.0,correct,1.755025365264349
+MobileUNet,baseline,BRISC test,scorecam,enc.4,28,1.0,misclassified,1.2746354714541965
+MobileUNet,baseline,BRISC test,intgrad,enc.4,75,1.0,correct,8.397045415698322
+MobileUNet,baseline,BRISC test,intgrad,enc.4,28,1.0,misclassified,8.794505005922579
+MobileUNet,baseline,BRISC test,occlusion,enc.4,75,1.0,correct,8.085185583637005
+MobileUNet,baseline,BRISC test,occlusion,enc.4,28,1.0,misclassified,6.329295649784363
+YOLO11n-cls_scratch_matched,yolo,BRISC test,gradcampp,model.10.conv,77,1.0,correct,1.6528325748616561
+YOLO11n-cls_scratch_matched,yolo,BRISC test,gradcampp,model.10.conv,26,1.0,misclassified,1.5216627869276245
+YOLO11n-cls_scratch_matched,yolo,BRISC test,hirescam,model.10.conv,77,1.0,correct,1.5214530433400923
+YOLO11n-cls_scratch_matched,yolo,BRISC test,hirescam,model.10.conv,26,1.0,misclassified,1.3444831855152537
+YOLO11n-cls_scratch_matched,yolo,BRISC test,layercam,model.10.conv,77,1.0,correct,1.6526863502088673
+YOLO11n-cls_scratch_matched,yolo,BRISC test,layercam,model.10.conv,26,1.0,misclassified,1.5214852046988332
+YOLO11n-cls_scratch_matched,yolo,BRISC test,scorecam,model.10.conv,77,1.0,correct,1.371727745746992
+YOLO11n-cls_scratch_matched,yolo,BRISC test,scorecam,model.10.conv,26,1.0,misclassified,1.2441460296200284
+YOLO11n-cls_scratch_matched,yolo,BRISC test,intgrad,model.10.conv,77,1.0,correct,6.287711739048132
+YOLO11n-cls_scratch_matched,yolo,BRISC test,intgrad,model.10.conv,26,1.0,misclassified,6.1523826273194775
+YOLO11n-cls_scratch_matched,yolo,BRISC test,occlusion,model.10.conv,77,1.0,correct,8.100302606883956
+YOLO11n-cls_scratch_matched,yolo,BRISC test,occlusion,model.10.conv,26,1.0,misclassified,2.429085180063924
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,gradcampp,model.10.conv,84,1.0,correct,2.55938152953609
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,gradcampp,model.10.conv,19,1.0,misclassified,2.506732783610252
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,hirescam,model.10.conv,84,1.0,correct,2.5717796657216057
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,hirescam,model.10.conv,19,1.0,misclassified,2.219509335608323
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,layercam,model.10.conv,84,1.0,correct,2.5596425362038793
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,layercam,model.10.conv,19,1.0,misclassified,2.5072639587567704
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,scorecam,model.10.conv,84,1.0,correct,2.4481688964918202
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,scorecam,model.10.conv,19,1.0,misclassified,2.383522244915547
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,intgrad,model.10.conv,84,1.0,correct,5.955798942441634
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,intgrad,model.10.conv,19,1.0,misclassified,8.614123644981152
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,occlusion,model.10.conv,84,1.0,correct,5.103781395123307
+YOLO11n-cls_pretrained_REF,yolo,BRISC test,occlusion,model.10.conv,19,1.0,misclassified,5.60438950636597

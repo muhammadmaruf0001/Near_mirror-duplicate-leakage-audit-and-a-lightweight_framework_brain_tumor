@@ -1,0 +1,6 @@
+{
+  "nn_mask_copy_dice_tumor_slices": 0.40426912766009065,
+  "frac_test_with_neighbour_cos_ge_0_95": 0.016,
+  "frac_test_with_neighbour_cos_ge_0_98": 0.0,
+  "median_nn_cos": 0.8827652335166931
+}

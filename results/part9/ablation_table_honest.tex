@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Module ablations on the clean-split test set (paired over seeds and near-duplicate groups; Holm-corrected).}
+\begin{tabular}{lllllll}
+\toprule
+description & Dice diff & CI low & CI high & effect\_on\_dice & acc\_diff & effect\_on\_accuracy \\
+\midrule
+BAFR+ refinement and deep supervision & 0.008 & 0.002 & 0.015 & helps & -0.001 & no reliable effect \\
+boundary supervision (fixed weight) & 0.006 & 0.001 & 0.011 & helps & -0.002 & no reliable effect \\
+CSFF cross-scale fusion & 0.002 & -0.006 & 0.011 & no reliable effect & -0.013 & no reliable effect \\
+geometric + gamma augmentation & 0.001 & -0.007 & 0.008 & no reliable effect & -0.007 & no reliable effect \\
+v1 design (GroupNorm, CSFF on all levels) instead of v2 & 0.015 & 0.004 & 0.026 & helps & 0.016 & no reliable effect \\
+tumor-type head (effect on Dice) & -0.000 & -0.010 & 0.009 & no reliable effect & -- & - \\
+redundancy-aware sampling & -0.009 & -0.016 & -0.003 & hurts & -0.018 & no reliable effect \\
+smoothed Dice (false-positive control) & -0.011 & -0.018 & -0.004 & hurts & -0.008 & no reliable effect \\
+degradation-aware training + uncertainty head (clean images) & -0.011 & -0.019 & -0.004 & hurts & 0.003 & no reliable effect \\
+\bottomrule
+\end{tabular}
+\end{table}

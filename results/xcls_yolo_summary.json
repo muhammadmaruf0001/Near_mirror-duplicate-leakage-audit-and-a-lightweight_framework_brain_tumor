@@ -1,0 +1,173 @@
+{
+  "subset": "clean",
+  "n": 4277,
+  "accuracy": {
+    "B_fixed": 0.9052606967500585,
+    "G_robust": 0.9058685994856207,
+    "U_unet_std@lr0.0004": 0.6327332242225859,
+    "U_unet_pm@lr0.0004": 0.7346738368014962,
+    "AttnUNet@lr0.0004": 0.6379237783493102,
+    "TransUNet_lite@lr0.0004": 0.7200374093991115,
+    "MobileUNet@lr0.001": 0.792564881926584,
+    "YOLO11n-seg_3cls_scratch_matched": 0.7838204348842648,
+    "YOLO11n-cls_scratch_matched": 0.8129062426934766,
+    "YOLO11n-cls_pretrained_REF": 0.8576104746317512
+  },
+  "fp_rate_no_tumor": {
+    "B_fixed": 0.06086956521739131,
+    "G_robust": 0.09130434782608696,
+    "U_unet_std@lr0.0004": 0.21304347826086958,
+    "U_unet_pm@lr0.0004": 0.16983695652173914,
+    "AttnUNet@lr0.0004": 0.18885869565217392,
+    "TransUNet_lite@lr0.0004": 0.1967391304347826,
+    "MobileUNet@lr0.001": 0.1888586956521739,
+    "YOLO11n-seg_scratch_matched": 0.1826086956521739,
+    "YOLO11n-seg_scratch_matched_robust": 0.25353260869565214,
+    "YOLO11n-seg_pretrained_REF": 0.24320652173913043,
+    "YOLO11n-seg_3cls_scratch_matched": 0.29755434782608703
+  },
+  "contrasts": [
+    {
+      "contrast": "B_fixed - YOLO11n-seg_scratch_matched",
+      "metric": "tumor present / absent accuracy",
+      "subset": "clean",
+      "mean_diff": 0.09361702127659574,
+      "ci2_low": 0.07566003548453763,
+      "ci2_high": 0.11179041529100024,
+      "verdict": "supported"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-seg_scratch_matched",
+      "metric": "tumor present / absent accuracy",
+      "subset": "strict test subset",
+      "mean_diff": 0.12205438066465257,
+      "ci2_low": 0.08442879301637689,
+      "ci2_high": 0.1606060606060606,
+      "verdict": "supported"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-seg_scratch_matched_robust",
+      "metric": "tumor present / absent accuracy",
+      "subset": "clean",
+      "mean_diff": 0.07196633154079964,
+      "ci2_low": 0.0564766115718037,
+      "ci2_high": 0.08652956514511999,
+      "verdict": "supported"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-seg_scratch_matched_robust",
+      "metric": "tumor present / absent accuracy",
+      "subset": "strict test subset",
+      "mean_diff": 0.1190332326283988,
+      "ci2_low": 0.08632009704135413,
+      "ci2_high": 0.1536155598001763,
+      "verdict": "supported"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-seg_pretrained_REF",
+      "metric": "tumor present / absent accuracy",
+      "subset": "clean",
+      "mean_diff": 0.04512508767827917,
+      "ci2_low": 0.035176659893087464,
+      "ci2_high": 0.055609317922996004,
+      "verdict": "inconclusive (< 3 seeds)"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-seg_pretrained_REF",
+      "metric": "tumor present / absent accuracy",
+      "subset": "strict test subset",
+      "mean_diff": 0.05740181268882175,
+      "ci2_low": 0.0182370820668693,
+      "ci2_high": 0.09667673716012085,
+      "verdict": "inconclusive (< 3 seeds)"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-seg_3cls_scratch_matched",
+      "metric": "tumor-type accuracy",
+      "subset": "clean",
+      "mean_diff": 0.12144026186579378,
+      "ci2_low": 0.10813717994236692,
+      "ci2_high": 0.13652819100226013,
+      "verdict": "supported"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-seg_3cls_scratch_matched",
+      "metric": "tumor-type accuracy",
+      "subset": "strict test subset",
+      "mean_diff": 0.15709969788519634,
+      "ci2_low": 0.11732522796352583,
+      "ci2_high": 0.19700621145768163,
+      "verdict": "supported"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-cls_scratch_matched",
+      "metric": "tumor-type accuracy",
+      "subset": "clean",
+      "mean_diff": 0.09235445405658171,
+      "ci2_low": 0.07651771195652612,
+      "ci2_high": 0.1084910661015625,
+      "verdict": "supported"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-cls_scratch_matched",
+      "metric": "tumor-type accuracy",
+      "subset": "strict test subset",
+      "mean_diff": 0.09425981873111784,
+      "ci2_low": 0.05792444166911549,
+      "ci2_high": 0.13069908814589665,
+      "verdict": "supported"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-cls_pretrained_REF",
+      "metric": "tumor-type accuracy",
+      "subset": "clean",
+      "mean_diff": 0.04395604395604396,
+      "ci2_low": 0.031009672103589243,
+      "ci2_high": 0.05735516426285772,
+      "verdict": "inconclusive (< 3 seeds)"
+    },
+    {
+      "contrast": "B_fixed - YOLO11n-cls_pretrained_REF",
+      "metric": "tumor-type accuracy",
+      "subset": "strict test subset",
+      "mean_diff": 0.054380664652567974,
+      "ci2_low": 0.014925373134328358,
+      "ci2_high": 0.09697706548770368,
+      "verdict": "inconclusive (< 3 seeds)"
+    }
+  ],
+  "transfer": [
+    {
+      "model": "YOLO11n-cls, scratch",
+      "accuracy_mean": 0.9385826771653545,
+      "accuracy_strict_test": 0.9329305135951662
+    },
+    {
+      "model": "YOLO11n-cls, BRISC-pretrained",
+      "accuracy_mean": 0.9460067491563555,
+      "accuracy_strict_test": 0.9377643504531722
+    },
+    {
+      "model": "YOLO11n-cls, ImageNet-pretrained REFERENCE",
+      "accuracy_mean": 0.9730033745781776,
+      "accuracy_strict_test": 0.9685800604229609
+    },
+    {
+      "model": "B_fixed architecture, scratch",
+      "accuracy_mean": 0.9232845894263217,
+      "accuracy_strict_test": 0.923262839879154
+    },
+    {
+      "model": "B_fixed architecture, BRISC-pretrained",
+      "accuracy_mean": 0.9554555680539932,
+      "accuracy_strict_test": 0.9456193353474319
+    },
+    {
+      "model": "B_fixed, zero-shot (trained on BRISC only)",
+      "accuracy_mean": 0.9169853768278966,
+      "accuracy_strict_test": NaN
+    }
+  ],
+  "failures": {},
+  "note": "BDNeuro-MRI has no masks: external segmentation accuracy is not measured for any model."
+}

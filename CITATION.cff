@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or the controlled split, please cite it as below."
+title: "Towards Trustworthy Brain Tumor MRI Benchmarks: Mirrored Near-Duplicate Leakage and a Leakage-Audited Lightweight Multi-Task Network for Segmentation and Classification"
+authors:
+  - family-names: Maruf
+    given-names: Md Mahmudul Islam
+  - family-names: Junaid
+    given-names: Md
+  - family-names: Sultana
+    given-names: Hajera
+  - family-names: Rafi
+    given-names: Md Naimul Islam
+  - family-names: Hasnat
+    given-names: Akash
+license: MIT
+repository-code: "https://github.com/muhammadmaruf0001/Near_mirror-duplicate-leakage-audit-and-a-lightweight_framework_brain_tumor"
+date-released: 2026-12-19

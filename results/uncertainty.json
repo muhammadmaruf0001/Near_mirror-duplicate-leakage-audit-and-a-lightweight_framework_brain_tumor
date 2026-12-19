@@ -1,0 +1,10 @@
+{
+  "model": "G_robust",
+  "n_slices": 200,
+  "T": 10,
+  "dice_det": 0.7544993967436946,
+  "dice_mc": 0.7535986119129566,
+  "spearman_entropy_vs_error": 0.7683116510852209,
+  "boundary_entropy_ratio_median": 149.8780288696289,
+  "unc_head_auroc": 0.9760485216250688
+}

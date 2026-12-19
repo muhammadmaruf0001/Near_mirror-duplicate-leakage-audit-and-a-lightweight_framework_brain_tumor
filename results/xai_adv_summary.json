@@ -1,0 +1,38 @@
+{
+  "model": "B_fixed (ours)",
+  "seed": 42,
+  "n_per_class": 25,
+  "failures": {},
+  "localising_methods_brisc": [
+    "gradcampp (decoder L0)",
+    "hirescam (decoder L0)",
+    "intgrad",
+    "layercam (decoder L0)",
+    "occlusion",
+    "scorecam"
+  ],
+  "faithful_methods": {
+    "BRISC test": [
+      "intgrad",
+      "occlusion"
+    ],
+    "BDNeuro-MRI (external, clean)": [
+      "intgrad",
+      "occlusion"
+    ]
+  },
+  "sanity_failures": [],
+  "comparison_method": "occlusion (model-agnostic: the same perturbation for every architecture; the other methods are in xai_adv_ours_vs_baselines.csv)",
+  "ours_more_than": [
+    "AttnUNet",
+    "MobileUNet",
+    "TransUNet_lite",
+    "U_unet_pm",
+    "U_unet_std",
+    "YOLO11n-cls_pretrained_REF",
+    "YOLO11n-cls_scratch_matched"
+  ],
+  "ours_less_than": [],
+  "minutes": 23.0,
+  "claim_allowed": "The tumor-type decision of B_fixed (ours) can be explained with intgrad, occlusion (localises the tumor, faithful, passes the sanity check on BRISC)."
+}

@@ -1,0 +1,4 @@
+contrast,seeds,mean_diff,ci2_low,ci2_high,baseline_median_accuracy,note
+"B_fixed - AttnUNet@lr0.0004 (failed seed(s) [2024, 7] removed)",3,0.15266666666666664,0.10471628465873356,0.1990557992202729,0.735,
+B_fixed - TransUNet_lite@lr0.0004 (failed seed(s) [99] removed),4,0.14750000000000002,0.09585686203584945,0.202228381241273,0.737,
+B_fixed - MobileUNet@lr0.001 (failed seed(s) [2024] removed),4,0.05,0.020555893289563004,0.08325109649122804,0.879,

@@ -1,0 +1,3 @@
+baseline,gap_at_1x,verdict_1x,gap_at_budget,verdict_budget,baseline_dice_1x,baseline_dice_budget
+MobileUNet,0.037511260026337215,supported,0.025699646504478518,supported,0.7501162620402206,0.7817241432820665
+U_unet_std,0.09315178257018285,supported,0.04163398650505283,supported,0.6944757394963749,0.765789803281492

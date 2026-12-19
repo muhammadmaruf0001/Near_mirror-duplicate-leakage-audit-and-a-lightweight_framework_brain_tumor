@@ -1,0 +1,7 @@
+{
+  "full_model": "B_fixed",
+  "adaptive_justified_on_validation": false,
+  "val_dice": {
+    "B_fixed": 0.763271663596554
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model": "B_fixed",
+  "subset": "clean",
+  "external_mean_entropy": 0.34017133712768555,
+  "external_mean_seg_entropy": 0.004788744729012251,
+  "indomain_mean_entropy": 0.3087058961391449,
+  "shift_detection_auroc": 0.5403709375730652
+}

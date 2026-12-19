@@ -1,0 +1,24 @@
+{
+  "n": 331,
+  "n_seeds": 5,
+  "acc_a": 0.945619335347432,
+  "acc_b": 0.9377643504531722,
+  "mean_diff": 0.007854984894259818,
+  "seed_std_of_diff": 0.015196104338319387,
+  "seeds_a_wins": 4,
+  "seeds_b_wins": 1,
+  "ci2_low": -0.015108035886463604,
+  "ci2_high": 0.03132530120481928,
+  "mcnemar_p_median": 0.5234670639038086,
+  "mcnemar_p_per_seed": [
+    0.8238029479980469,
+    0.5234670639038086,
+    0.049041748046875,
+    0.6072387695312499,
+    0.359283447265625
+  ],
+  "contrast": "B_fixed transfer - YOLO11n-cls transfer (both BRISC-pretrained)",
+  "subset": "strict test subset",
+  "p_holm": 0.5234670639038086,
+  "verdict": "NOT supported"
+}

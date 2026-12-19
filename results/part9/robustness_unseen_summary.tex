@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Robustness to MRI artefacts not used in training (Gibbs ringing, ghosting, k-space spikes, gamma shift; 3 severities).}
+\begin{tabular}{lllllll}
+\toprule
+model & clean\_dice & unseen\_mean\_dice & unseen\_worst\_dice & unseen\_retention & unseen\_cls\_acc & unseen\_cls\_ece \\
+\midrule
+A\_baseline & 0.769 & 0.543 & 0.074 & 0.707 & 0.663 & 0.211 \\
+B\_fixed & 0.783 & 0.544 & 0.042 & 0.695 & 0.659 & 0.213 \\
+G\_robust & 0.770 & 0.625 & 0.158 & 0.811 & 0.763 & 0.113 \\
+G\_robust\_RA & 0.761 & 0.615 & 0.174 & 0.808 & 0.746 & 0.108 \\
+B\_noGeo & 0.781 & 0.531 & 0.045 & 0.680 & 0.647 & 0.240 \\
+U\_unet\_std@lr0.0004 & 0.689 & 0.468 & 0.139 & 0.680 & 0.468 & 0.246 \\
+U\_unet\_pm@lr0.0004 & 0.682 & 0.491 & 0.164 & 0.720 & 0.566 & 0.196 \\
+AttnUNet@lr0.0004 & 0.694 & 0.482 & 0.100 & 0.694 & 0.473 & 0.228 \\
+TransUNet\_lite@lr0.0004 & 0.669 & 0.464 & 0.149 & 0.695 & 0.567 & 0.216 \\
+MobileUNet@lr0.001 & 0.748 & 0.481 & 0.061 & 0.643 & 0.609 & 0.224 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,6 @@
+n_groups,n_seeds,mean_diff,seed_std_of_diff,seeds_a_wins,ci2_low,ci2_high,contrast,description,family,p_raw,p_holm,verdict
+706,5,0.025699646504478518,0.008056617859089343,5,0.014669805120949769,0.037493504666144026,D_full@ep2x - best:MobileUNet@ep2x,"complete model vs MobileUNet, both at 2x budget (lr of MobileUNet re-chosen on validation)",budget,3.9372344191245015e-11,3.9372344191245015e-11,supported
+706,5,0.03160788124184598,0.009253502374913966,5,0.021462391144121646,0.041690283071184005,best:MobileUNet@ep2x - best:MobileUNet,effect of the larger budget on MobileUNet,budget,2.0646597492103762e-41,8.258638996841505e-41,supported
+706,5,0.04163398650505283,0.007410951596366904,5,0.02973944726363788,0.05408020767734689,D_full@ep2x - best:U_unet_std@ep2x,"complete model vs U_unet_std, both at 2x budget (lr of U_unet_std re-chosen on validation)",budget,1.1402112400982471e-23,2.2804224801964943e-23,supported
+706,5,0.07131406378511732,0.015762247110876367,5,0.05431925474834518,0.08859286685269861,best:U_unet_std@ep2x - best:U_unet_std,effect of the larger budget on U_unet_std,budget,3.628378704493704e-55,1.814189352246852e-54,supported
+706,5,0.019796267719987277,0.005181783277562514,5,0.013079753686910889,0.026623603711027077,D_full@ep2x - D_full,effect of the larger budget on the complete model,budget,1.8598884432249114e-37,5.579665329674734e-37,supported

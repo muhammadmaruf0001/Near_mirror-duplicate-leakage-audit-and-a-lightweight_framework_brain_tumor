@@ -1,0 +1,60 @@
+{
+  "title": "Near-Duplicate Leakage Inflates Brain Tumor MRI Benchmarks: A Leakage-Controlled, Robust and Uncertainty-Aware Evaluation of Lightweight Multi-Task Segmentation and Classification with External Validation",
+  "title_alt": "Lightweight Robust, Uncertainty-Aware Brain Tumor Segmentation and Classification under Near-Duplicate Leakage Control with External Validation",
+  "allowed_words": {
+    "Robust": true,
+    "Lightweight": true,
+    "External Validation": true,
+    "Generalizable / cross-dataset generalisation": true,
+    "Leakage (as headline)": true
+  },
+  "proposed_model": "B_fixed",
+  "robust_unseen": "supported",
+  "gap_at_budget": "holds (from an earlier session)",
+  "leakage": "leak-driven inflation",
+  "lightweight_ratios": {
+    "params_M": 0.2744131256899313,
+    "MACs_G": 0.19655348770135095,
+    "gpu_latency_ms": 2.1096394449191718,
+    "cpu_latency_ms": 0.8199385605678539,
+    "gpu_throughput_bs32": 0.8382670124332317
+  },
+  "external": {
+    "subset": "clean",
+    "n": 4277,
+    "accuracy": 0.9052606967500585,
+    "ci": [
+      0.8972817453876536,
+      0.9136219531259525
+    ],
+    "macro_f1": 0.9004001385016519,
+    "majority": 0.36637830254851533,
+    "gap": 0.027014037055310802,
+    "valid": true,
+    "transfer_accuracy": 0.9554555680539932,
+    "transfer_macro_f1": 0.9541716173954949
+  },
+  "status": {
+    "unseen": "done",
+    "selection": "done",
+    "efficiency": "done",
+    "extended": "done",
+    "prevalence": "done",
+    "leakage": "done",
+    "nnunet": "not requested",
+    "review2_A": "done",
+    "review2_B": "done",
+    "review2_C": "done",
+    "review2_D": "done",
+    "review2_E": "done",
+    "review2_F": "done",
+    "review2_G": "done",
+    "review2_H": "done",
+    "review2_I": "done"
+  },
+  "open": [
+    "R4",
+    "R7",
+    "R9"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "B_fixed": {
+    "temperature": 1.0106731186024769,
+    "spearman_error_vs_entropy_over_conditions": 0.8793331254589011,
+    "clean_accuracy": 0.927,
+    "mean_degraded_accuracy": 0.7389444444444444,
+    "worst_case_accuracy": 0.137,
+    "accuracy_retention": 0.7971353230252906,
+    "clean_ece": 0.02517512175440794,
+    "mean_degraded_ece": 0.1434145635830032,
+    "mean_degraded_ece_temperature_scaled": 0.14336171127857963
+  },
+  "G_robust": {
+    "temperature": 0.9206409799504078,
+    "spearman_error_vs_entropy_over_conditions": 0.9297633082958989,
+    "clean_accuracy": 0.938,
+    "mean_degraded_accuracy": 0.9094444444444445,
+    "worst_case_accuracy": 0.829,
+    "accuracy_retention": 0.9695569770196637,
+    "clean_ece": 0.029065626561641692,
+    "mean_degraded_ece": 0.024601740272508735,
+    "mean_degraded_ece_temperature_scaled": 0.021258837608736498
+  }
+}

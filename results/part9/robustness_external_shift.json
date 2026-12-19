@@ -1,0 +1,18 @@
+{
+  "n": 4277,
+  "n_seeds": 5,
+  "acc_a": 0.9058685994856207,
+  "acc_b": 0.9052606967500585,
+  "mean_diff": 0.0006079027355623105,
+  "seed_std_of_diff": 0.0048104409067353335,
+  "seeds_a_wins": 3,
+  "seeds_b_wins": 2,
+  "ci2_low": -0.007145064388500977,
+  "ci2_high": 0.008295279473546711,
+  "mcnemar_p_median": 0.39447054777967505,
+  "contrast": "G_robust - D_full | external dataset (clean subset, zero-shot)",
+  "description": "natural acquisition shift",
+  "p_holm": 0.39447054777967505,
+  "verdict": "NOT supported",
+  "subset": "clean"
+}

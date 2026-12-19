@@ -1,0 +1,11 @@
+model,source,n_seeds,n_test,accuracy_mean,accuracy_seed_std,balanced_accuracy_mean,balanced_accuracy_seed_std,macro_f1_mean,macro_f1_seed_std,macro_auroc_mean,macro_auroc_seed_std,ece_mean,ece_seed_std,accuracy_clean_test,macro_f1_clean_test,n_strict_test,accuracy_strict_test,macro_f1_strict_test
+"B_fixed architecture, scratch",this notebook,5.0,889.0,0.9232845894263217,0.0051178011995848625,0.9274975755803092,0.0038535561553128417,0.9219458952264571,0.005122173298715685,0.9909941623816338,0.0014232915632998737,0.02723701358243774,0.003724957979608351,0.9346811819595645,0.9297733623982307,331.0,0.923262839879154,0.9133240918067458
+"B_fixed architecture, BRISC-pretrained",this notebook,5.0,889.0,0.9554555680539932,0.004941705879974966,0.9581630760575633,0.0043870455275568715,0.9541716173954949,0.0043770697026098366,0.9954634898621928,0.0007904430067369614,0.03265149034182589,0.0038478132289735526,0.9601866251944011,0.9569592953703238,331.0,0.9456193353474319,0.9379016161972589
+"B_fixed, zero-shot (trained on BRISC only)",this notebook,5.0,889.0,0.9169853768278966,,0.9239602378613698,,0.9150790586230382,,0.9852626878589298,,0.024095128900691005,,,,,,
+CNN (From scratch),"reported by the dataset authors - NOT reproduced, different recipe",,,0.847,,,,0.8457,,,,,,,,,,
+ViT (From scratch),"reported by the dataset authors - NOT reproduced, different recipe",,,0.8256,,,,0.824,,,,,,,,,,
+Hybrid CNN–ViT (From scratch),"reported by the dataset authors - NOT reproduced, different recipe",,,0.8189,,,,0.8201,,,,,,,,,,
+ResNet50 (Frozen pretrained),"reported by the dataset authors - NOT reproduced, different recipe",,,0.8031,,,,0.8022,,,,,,,,,,
+DenseNet121 (Frozen pretrained),"reported by the dataset authors - NOT reproduced, different recipe",,,0.8706,,,,0.8703,,,,,,,,,,
+ResNet50 (Fine-tuned),"reported by the dataset authors - NOT reproduced, different recipe",,,0.9708,,,,0.9708,,,,,,,,,,
+DenseNet121 (Fine-tuned),"reported by the dataset authors - NOT reproduced, different recipe",,,0.9831,,,,0.9831,,,,,,,,,,

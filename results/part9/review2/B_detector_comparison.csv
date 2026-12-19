@@ -1,0 +1,9 @@
+reference_pool,detector,test_slices_flagged,share
+controlled (after pruning),original cosine >= 0.95,18,0.018
+controlled (after pruning),dihedral cosine >= 0.95,23,0.023
+controlled (after pruning),pHash Hamming <= 8 / 63 bits,425,0.425
+controlled (after pruning),SSIM >= 0.90 (top-5 candidates),0,0.0
+removed (leaked) slices,original cosine >= 0.95,461,0.461
+removed (leaked) slices,dihedral cosine >= 0.95,703,0.703
+removed (leaked) slices,pHash Hamming <= 8 / 63 bits,478,0.478
+removed (leaked) slices,SSIM >= 0.90 (top-5 candidates),106,0.106

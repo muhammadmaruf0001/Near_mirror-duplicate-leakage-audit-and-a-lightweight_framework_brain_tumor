@@ -1,0 +1,8 @@
+{
+  "model": "B_fixed",
+  "seed": 42,
+  "n_slices": 16,
+  "deletion_auc_cam": 0.1953975324290589,
+  "deletion_auc_random": 0.2646573480439336,
+  "stability_spearman_mean": 0.7209662106578515
+}
