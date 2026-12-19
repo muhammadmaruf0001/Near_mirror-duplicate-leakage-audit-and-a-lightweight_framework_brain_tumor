@@ -24,18 +24,31 @@ Public brain tumor MRI collections are merged from overlapping sources, so a tes
 | Zero-shot accuracy on the clean BDNeuro-MRI remainder (4,277 images) | **0.905** vs 0.793 for the best baseline |
 | Efficiency vs a standard U-Net | 3.6× fewer parameters, 5.1× fewer MACs, 1.2× faster on CPU |
 
-### Segmentation on the controlled split (128 px, five seeds, cluster-averaged)
+### Results on the controlled split at 128 px and 256 px
+
+**128 × 128 px** (all models, five seeds, cluster-averaged Dice on tumor-bearing test slices; accuracy on all 1,000 test slices)
 
 | Model | Params | Dice | Tumor-type accuracy |
 |---|---|---|---|
 | **LBN-F (ours)** | 2.15 M | **0.788** | **0.924** |
-| LBN-F-R (ours, degradation-aware) | — | 0.776 | 0.927 |
+| LBN-F-R (ours, degradation-aware) | 2.15 M | 0.776 | 0.927 |
 | MobileNetV2-U-Net | 3.17 M | 0.750 | 0.849 |
-| Attention U-Net | — | 0.698 | 0.684 |
+| Attention U-Net | 7.92 M | 0.698 | 0.684 |
 | U-Net (standard) | 7.83 M | 0.695 | 0.690 |
 | U-Net (parameter-matched) | 2.50 M | 0.688 | 0.777 |
-| TransUNet-style | — | 0.673 | 0.757 |
-| YOLO11n-seg (scratch, matched) | — | 0.655 | — |
+| TransUNet-style | 2.35 M | 0.673 | 0.757 |
+| YOLO11n-seg (scratch, matched) | 2.84 M | 0.655 | 0.876* |
+
+\* Tumor-type accuracy of the matched three-class YOLO11n-seg variant (2.84 M parameters), which predicts the tumor type with its masks.
+
+**256 × 256 px** (LBN-F and the strongest baseline, seeds 42, 123 and 2024)
+
+| Model | Params | Dice (128 → 256 px) | Tumor-type accuracy (128 → 256 px) |
+|---|---|---|---|
+| **LBN-F (ours)** | 2.15 M | 0.785 → **0.810** | 0.926 → **0.930** |
+| MobileNetV2-U-Net | 3.17 M | 0.748 → 0.737 | 0.828 → 0.858 |
+
+At 256 px LBN-F's Dice lead over the strongest baseline widened from 0.038 to 0.073 (95% CI 0.063–0.083, every seed).
 
 ## Figures
 
